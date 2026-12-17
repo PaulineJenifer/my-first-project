@@ -2,7 +2,7 @@ table {
   width: 100%;
   border-collapse: collapse; /* Merges double borders into a single line */
   font-family: Arial, sans-serif;
-  background-color: pink;
+  background-color: lightgreen;
   color:#FFFFFF;
 }
 th, td {
