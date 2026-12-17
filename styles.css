@@ -1,0 +1,18 @@
+table {
+  width: 100%;
+  border-collapse: collapse; /* Merges double borders into a single line */
+  font-family: Arial, sans-serif;
+  background-color: pink;
+  color:#FFFFFF;
+}
+th, td {
+  border: 4px solid yellow;
+  padding: 20px;
+  text-align: center;
+}
+th { 
+  font-weight: bold;
+}
+.middata{
+  text-align:center;
+}
